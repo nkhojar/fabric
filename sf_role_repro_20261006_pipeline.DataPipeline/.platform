@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "DataPipeline",
+    "displayName": "sf_role_repro_20261006_pipeline",
+    "description": "Manual Snowflake role baseline to lab Lakehouse. Runtime role unset; workspace staging. No schedule."
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "7a932132-4b33-9ba6-458e-517704c3bc93"
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "$schema": "https://github.com/Azure/data-api-builder/releases/latest/download/dab.draft.schema.json",
+  "entities": {
+    "PriceChange": {
+      "source": "PriceChanges",
+      "permissions": [
+        {
+          "role": "authenticated",
+          "actions": [
+            "create",
+            "read"
+          ]
+        }
+      ],
+      "x-schema": {
+        "fields": {
+          "id": {
+            "dbType": "UNIQUEIDENTIFIER",
+            "nullable": false,
+            "defaultValue": null
+          },
+          "productId": {
+            "dbType": "NVARCHAR(MAX)",
+            "nullable": false,
+            "defaultValue": null
+          },
+          "productName": {
+            "dbType": "NVARCHAR(MAX)",
+            "nullable": false,
+            "defaultValue": null
+          },
+          "oldPrice": {
+            "dbType": "DECIMAL(18,2)",
+            "nullable": false,
+            "defaultValue": null
+          },
+          "newPrice": {
+            "dbType": "DECIMAL(18,2)",
+            "nullable": false,
+            "defaultValue": null
+          },
+          "comment": {
+            "dbType": "NVARCHAR(400)",
+            "nullable": true,
+            "defaultValue": null
+          },
+          "changedBy": {
+            "dbType": "NVARCHAR(MAX)",
+            "nullable": false,
+            "defaultValue": null
+          },
+          "changedAt": {
+            "dbType": "DATETIME2",
+            "nullable": false,
+            "defaultValue": null
+          }
+        },
+        "constraints": {
+          "primaryKey": {
+            "name": "PK_PriceChanges",
+            "columns": [
+              "id"
+            ]
+          },
+          "foreignKeys": [],
+          "checkConstraints": [],
+          "uniqueConstraints": []
+        }
+      },
+      "relationships": null,
+      "mappings": null
+    },
+    "ProductPricing": {
+      "source": "ProductPricings",
+      "permissions": [
+        {
+          "role": "authenticated",
+          "actions": [
+            "create",
+            "read",
+            "update"
+          ]
+        }
+      ],
+      "x-schema": {
+        "fields": {
+          "id": {
+            "dbType": "UNIQUEIDENTIFIER",
+            "nullable": false,
+            "defaultValue": null
+          },
+          "productName": {
+            "dbType": "NVARCHAR(100)",
+            "nullable": false,
+            "defaultValue": null
+          },
+          "category": {
+            "dbType": "NVARCHAR(50)",
+            "nullable": false,
+            "defaultValue": null
+          },
+          "price": {
+            "dbType": "DECIMAL(18,2)",
+            "nullable": false,
+            "defaultValue": null
+          },
+          "status": {
+            "dbType": "NVARCHAR(MAX)",
+            "nullable": false,
+            "defaultValue": null
+          },
+          "comment": {
+            "dbType": "NVARCHAR(400)",
+            "nullable": true,
+            "defaultValue": null
+          },
+          "lastUpdatedAt": {
+            "dbType": "DATETIME2",
+            "nullable": false,
+            "defaultValue": null
+          }
+        },
+        "constraints": {
+          "primaryKey": {
+            "name": "PK_ProductPricings",
+            "columns": [
+              "id"
+            ]
+          },
+          "foreignKeys": [],
+          "checkConstraints": [
+            {
+              "name": "CK_ProductPricings_productName_minlen",
+              "expression": "LEN([productName]) \u003E= 1"
+            },
+            {
+              "name": "CK_ProductPricings_category_minlen",
+              "expression": "LEN([category]) \u003E= 1"
+            }
+          ],
+          "uniqueConstraints": []
+        }
+      },
+      "relationships": null,
+      "mappings": null
+    }
+  }
+}

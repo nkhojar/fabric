@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "DataPipeline",
+    "displayName": "Send_Email_SPN",
+    "description": "DRAFT - Service Principal authentication pending. Configure a licensed sender mailbox, create an Office 365 Outlook Service Principal connection, and obtain approved Mail.Send access before activating. Recipient: nikhojar@microsoft.com. No emails sent."
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "53a87f03-ca38-a608-417e-d8e133a8e89b"
+  }
+}

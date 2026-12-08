@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Lakehouse",
+    "displayName": "rest_connection_repro_20261021_lakehouse",
+    "description": "Isolated public sample data for REST connection parameterization reproduction."
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "4066c903-8211-9c62-40bb-042fcdc0ffaa"
+  }
+}

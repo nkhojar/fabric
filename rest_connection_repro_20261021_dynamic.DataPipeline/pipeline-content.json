@@ -1,0 +1,74 @@
+{
+  "properties": {
+    "description": "REST Copy connection A/B reproduction. Public sample data only.",
+    "activities": [
+      {
+        "type": "Copy",
+        "typeProperties": {
+          "source": {
+            "type": "RestSource",
+            "requestMethod": "GET",
+            "httpRequestTimeout": "00:01:40",
+            "requestInterval": "00.00:00:00.010",
+            "datasetSettings": {
+              "type": "RestResource",
+              "typeProperties": {
+                "relativeUrl": "todos"
+              },
+              "schema": [],
+              "externalReferences": {
+                "connection": {
+                  "type": "Expression",
+                  "value": "@pipeline().parameters.rest_connection_id"
+                }
+              },
+              "annotations": []
+            }
+          },
+          "sink": {
+            "type": "LakehouseTableSink",
+            "tableActionOption": "Append",
+            "partitionOption": "None",
+            "datasetSettings": {
+              "type": "LakehouseTable",
+              "typeProperties": {
+                "table": "rest_todos"
+              },
+              "schema": [],
+              "linkedService": {
+                "name": "rest_connection_repro_20261021_lakehouse",
+                "properties": {
+                  "type": "Lakehouse",
+                  "typeProperties": {
+                    "artifactId": "4066c903-8211-9c62-40bb-042fcdc0ffaa",
+                    "workspaceId": "00000000-0000-0000-0000-000000000000",
+                    "rootFolder": "Tables"
+                  },
+                  "annotations": []
+                }
+              },
+              "annotations": []
+            }
+          },
+          "enableStaging": false
+        },
+        "policy": {
+          "timeout": "0.00:05:00",
+          "retry": 0,
+          "retryIntervalInSeconds": 30,
+          "secureInput": false,
+          "secureOutput": false
+        },
+        "name": "Copy_REST_To_Lakehouse",
+        "dependsOn": []
+      }
+    ],
+    "parameters": {
+      "rest_connection_id": {
+        "type": "String",
+        "defaultValue": "8187b185-2cbf-41aa-9295-a4e96490ca9a"
+      }
+    },
+    "annotations": []
+  }
+}

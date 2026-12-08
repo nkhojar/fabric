@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "UserDataFunction",
+    "displayName": "WritebackFunctions",
+    "description": "Write-back functions for WritebackDemoDB"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "42e6067d-2824-9da5-4e23-655a08de372e"
+  }
+}

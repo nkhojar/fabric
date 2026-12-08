@@ -1,0 +1,122 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "pricingtable000000001",
+  "position": {
+    "x": 260,
+    "y": 20,
+    "z": 1000,
+    "height": 400,
+    "width": 1000,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ProductPricing"
+                    }
+                  },
+                  "Property": "ProductId"
+                }
+              },
+              "queryRef": "ProductPricing.ProductId",
+              "nativeQueryRef": "ProductId"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ProductPricing"
+                    }
+                  },
+                  "Property": "ProductName"
+                }
+              },
+              "queryRef": "ProductPricing.ProductName",
+              "nativeQueryRef": "ProductName"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ProductPricing"
+                    }
+                  },
+                  "Property": "Category"
+                }
+              },
+              "queryRef": "ProductPricing.Category",
+              "nativeQueryRef": "Category"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ProductPricing"
+                    }
+                  },
+                  "Property": "Price"
+                }
+              },
+              "queryRef": "ProductPricing.Price",
+              "nativeQueryRef": "Price"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ProductPricing"
+                    }
+                  },
+                  "Property": "Status"
+                }
+              },
+              "queryRef": "ProductPricing.Status",
+              "nativeQueryRef": "Status"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ProductPricing"
+                    }
+                  },
+                  "Property": "Comment"
+                }
+              },
+              "queryRef": "ProductPricing.Comment",
+              "nativeQueryRef": "Comment"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ProductPricing"
+                    }
+                  },
+                  "Property": "LastUpdatedAt"
+                }
+              },
+              "queryRef": "ProductPricing.LastUpdatedAt",
+              "nativeQueryRef": "LastUpdatedAt"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

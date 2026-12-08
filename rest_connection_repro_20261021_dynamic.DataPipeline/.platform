@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "DataPipeline",
+    "displayName": "rest_connection_repro_20261021_dynamic",
+    "description": "dynamic connection reference; isolated REST parameterization reproduction."
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "ec4cb902-a1c4-aac7-404a-9ff4a2e16f69"
+  }
+}

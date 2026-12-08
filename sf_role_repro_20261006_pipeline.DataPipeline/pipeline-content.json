@@ -1,0 +1,67 @@
+{
+  "properties": {
+    "description": "Snowflake role-removal control: cloud connection Role EXEC; source runtime Role unset. Manual lab test, not a Copy job.",
+    "activities": [
+      {
+        "type": "Copy",
+        "typeProperties": {
+          "source": {
+            "type": "CopySource",
+            "exportSettings": {
+              "type": "SnowflakeExportCopyCommand"
+            },
+            "datasetSettings": {
+              "type": "SnowflakeTable",
+              "typeProperties": {
+                "schema": "DOWNSTREAM",
+                "table": "SAMPLE_DATA",
+                "database": "SF_REPRO_20261006_DB"
+              },
+              "schema": [],
+              "externalReferences": {
+                "connection": "45119736-c2bb-4ae0-93d0-3a7ab5d430af"
+              },
+              "annotations": []
+            }
+          },
+          "sink": {
+            "type": "LakehouseTableSink",
+            "tableActionOption": "Append",
+            "partitionOption": "None",
+            "datasetSettings": {
+              "type": "LakehouseTable",
+              "typeProperties": {
+                "table": "role_test_a"
+              },
+              "schema": [],
+              "linkedService": {
+                "name": "sf_role_repro_20261006",
+                "properties": {
+                  "type": "Lakehouse",
+                  "typeProperties": {
+                    "artifactId": "e2b0afc0-358c-b2a8-4776-c8cb7d7177a1",
+                    "workspaceId": "00000000-0000-0000-0000-000000000000",
+                    "rootFolder": "Tables"
+                  },
+                  "annotations": []
+                }
+              },
+              "annotations": []
+            }
+          },
+          "enableStaging": true
+        },
+        "policy": {
+          "timeout": "0.00:10:00",
+          "retry": 0,
+          "retryIntervalInSeconds": 30,
+          "secureInput": false,
+          "secureOutput": false
+        },
+        "name": "Copy_Snowflake_Baseline",
+        "dependsOn": []
+      }
+    ],
+    "annotations": []
+  }
+}

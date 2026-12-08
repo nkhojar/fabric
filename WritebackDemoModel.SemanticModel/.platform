@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "WritebackDemoModel"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "ae5cd826-8761-a4e8-4948-55c79b3bf1e3"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "properties": {
+    "activities": [
+      {
+        "dependsOn": [],
+        "type": "Office365Email",
+        "state": "Inactive",
+        "onInactiveMarkAs": "Failed",
+        "description": "DRAFT - Outlook user OAuth email from/to nikhojar@microsoft.com. Corporate mailbox sign-in and consent pending. Inactive until an approved connection is bound. Existing SPN/WI pipelines unchanged.",
+        "policy": {
+          "timeout": "0.00:10:00",
+          "secureOutput": true,
+          "secureInput": true,
+          "retryIntervalInSeconds": 30,
+          "retry": 0
+        },
+        "externalReferences": {},
+        "name": "Send_Email_Using_User_OAuth",
+        "typeProperties": {
+          "subject": "Fabric email notification - User OAuth",
+          "to": "nikhojar@microsoft.com",
+          "body": "<p>This is a sample email from the Send_Email_UserOAuth pipeline in NikhilWorkspace, using an authorized Outlook user connection.</p>",
+          "from": "nikhojar@microsoft.com",
+          "importance": "Normal"
+        }
+      }
+    ],
+    "description": "DRAFT - Outlook user OAuth email from/to nikhojar@microsoft.com. Corporate mailbox sign-in and consent pending. Inactive until an approved connection is bound. Existing SPN/WI pipelines unchanged.",
+    "annotations": [
+      "Draft",
+      "UserOAuth",
+      "CorporateMailboxConsentPending"
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "DataPipeline",
+    "displayName": "Send_Email_WorkspaceIdentity",
+    "description": "DRAFT - Sender/recipient: nikhojar@microsoft.com. Workspace Identity Outlook connection attached. Authorized access to the sender mailbox in its home tenant is pending. Activity inactive; no email sent."
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "e7eeffbd-dc1c-b18f-45a9-81d106494a07"
+  }
+}

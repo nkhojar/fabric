@@ -1,0 +1,35 @@
+{
+  "properties": {
+    "description": "DRAFT - Service Principal authentication pending. Configure a licensed sender mailbox, create an Office 365 Outlook Service Principal connection, and obtain approved Mail.Send access before activating. Recipient: nikhojar@microsoft.com. No emails sent.",
+    "annotations": [
+      "Draft",
+      "AuthenticationPending",
+      "ServicePrincipal"
+    ],
+    "activities": [
+      {
+        "dependsOn": [],
+        "name": "Send_Email_Using_SPN",
+        "externalReferences": {},
+        "onInactiveMarkAs": "Failed",
+        "typeProperties": {
+          "body": "<p>This is an email notification from the Send_Email_SPN pipeline in NikhilWorkspace, using a Service Principal connection.</p>",
+          "to": "nikhojar@microsoft.com",
+          "subject": "Fabric email notification - Service Principal",
+          "importance": "Normal",
+          "from": ""
+        },
+        "state": "Inactive",
+        "policy": {
+          "secureInput": true,
+          "retry": 0,
+          "retryIntervalInSeconds": 30,
+          "secureOutput": true,
+          "timeout": "0.00:10:00"
+        },
+        "description": "DRAFT - Service Principal authentication pending. Configure a licensed sender mailbox, create an Office 365 Outlook Service Principal connection, and obtain approved Mail.Send access before activating. Recipient: nikhojar@microsoft.com. No emails sent.",
+        "type": "Office365Email"
+      }
+    ]
+  }
+}

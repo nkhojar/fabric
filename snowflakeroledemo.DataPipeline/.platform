@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "DataPipeline",
+    "displayName": "snowflakeroledemo"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "2b76ec32-2dee-bd82-4a0d-19e944015b30"
+  }
+}

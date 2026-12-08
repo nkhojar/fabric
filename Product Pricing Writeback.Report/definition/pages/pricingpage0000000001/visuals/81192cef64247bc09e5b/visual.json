@@ -1,0 +1,31 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "81192cef64247bc09e5b",
+  "position": {
+    "x": 260,
+    "y": 440,
+    "z": 2001,
+    "height": 90,
+    "width": 300,
+    "tabOrder": 2001
+  },
+  "visual": {
+    "visualType": "textSlicer",
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'New price'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

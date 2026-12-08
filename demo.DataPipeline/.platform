@@ -2,11 +2,10 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
   "metadata": {
     "type": "DataPipeline",
-    "displayName": "RunSyntheticSales",
-    "description": "Run synthetic sales validation. No external data, writes, or schedules."
+    "displayName": "demo"
   },
   "config": {
     "version": "2.0",
-    "logicalId": "23e2b1ac-8521-46b7-97ad-2c2646029654"
+    "logicalId": "187868dd-bb28-a808-459b-a597fabfd993"
   }
 }

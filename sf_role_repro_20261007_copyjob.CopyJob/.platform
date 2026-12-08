@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "CopyJob",
+    "displayName": "sf_role_repro_20261007_copyjob",
+    "description": "Manual full-copy Snowflake role reproduction. Existing lab connection; separate Lakehouse table; no runtime role override."
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "64b97eb6-6775-880f-452d-16f54fc863bf"
+  }
+}

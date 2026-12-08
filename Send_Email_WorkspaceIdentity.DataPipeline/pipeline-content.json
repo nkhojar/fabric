@@ -1,0 +1,37 @@
+{
+  "properties": {
+    "description": "DRAFT - Sender/recipient: nikhojar@microsoft.com. Workspace Identity Outlook connection attached. Authorized access to the sender mailbox in its home tenant is pending. Activity inactive; no email sent.",
+    "annotations": [
+      "Draft",
+      "SenderMailboxAuthorizationPending",
+      "WorkspaceIdentity"
+    ],
+    "activities": [
+      {
+        "typeProperties": {
+          "from": "nikhojar@microsoft.com",
+          "importance": "Normal",
+          "to": "nikhojar@microsoft.com",
+          "body": "<p>This is an email notification from the Send_Email_WorkspaceIdentity pipeline in NikhilWorkspace, using a Workspace Identity connection.</p>",
+          "subject": "Fabric email notification - Workspace Identity"
+        },
+        "state": "Inactive",
+        "description": "DRAFT - Sender/recipient: nikhojar@microsoft.com. Workspace Identity Outlook connection attached. Authorized access to the sender mailbox in its home tenant is pending. Activity inactive; no email sent.",
+        "type": "Office365Email",
+        "policy": {
+          "secureOutput": true,
+          "retryIntervalInSeconds": 30,
+          "timeout": "0.00:10:00",
+          "secureInput": true,
+          "retry": 0
+        },
+        "dependsOn": [],
+        "onInactiveMarkAs": "Failed",
+        "name": "Send_Email_Using_Workspace_Identity",
+        "externalReferences": {
+          "connection": "4fe80537-0656-485f-9eb1-892aca3774b6"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "AppBackend",
+    "displayName": "fabric-writeback-demo"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "c5668eb9-8136-b3b1-4570-d3b643eea8b9"
+  }
+}

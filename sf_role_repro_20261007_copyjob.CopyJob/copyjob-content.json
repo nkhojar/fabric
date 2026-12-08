@@ -1,0 +1,64 @@
+{
+  "properties": {
+    "jobMode": "Batch",
+    "source": {
+      "type": "SnowflakeTable",
+      "connectionSettings": {
+        "type": "Snowflake",
+        "typeProperties": {
+          "database": "SF_REPRO_20261006_DB"
+        },
+        "externalReferences": {
+          "connection": "45119736-c2bb-4ae0-93d0-3a7ab5d430af"
+        }
+      }
+    },
+    "destination": {
+      "type": "LakehouseTable",
+      "connectionSettings": {
+        "type": "Lakehouse",
+        "typeProperties": {
+          "workspaceId": "00000000-0000-0000-0000-000000000000",
+          "artifactId": "e2b0afc0-358c-b2a8-4776-c8cb7d7177a1",
+          "rootFolder": "Tables"
+        }
+      }
+    },
+    "policy": {
+      "timeout": "0.00:10:00",
+      "retry": 0
+    }
+  },
+  "activities": [
+    {
+      "id": "14b6a49e-ed68-4556-b753-d5bdd02783d2",
+      "properties": {
+        "source": {
+          "exportSettings": {
+            "type": "SnowflakeExportCopyCommand"
+          },
+          "datasetSettings": {
+            "schema": "DOWNSTREAM",
+            "table": "SAMPLE_DATA"
+          }
+        },
+        "destination": {
+          "writeBehavior": "Append",
+          "datasetSettings": {
+            "table": "copyjob_role_test_a"
+          }
+        },
+        "enableStaging": true,
+        "translator": {
+          "type": "TabularTranslator"
+        },
+        "typeConversionSettings": {
+          "typeConversion": {
+            "allowDataTruncation": false,
+            "treatBooleanAsNumber": false
+          }
+        }
+      }
+    }
+  ]
+}

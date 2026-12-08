@@ -1,0 +1,48 @@
+table ProductPricing
+
+	column ProductId
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: ProductId
+
+	column ProductName
+		dataType: string
+		summarizeBy: none
+		sourceColumn: ProductName
+
+	column Category
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Category
+
+	column Price
+		dataType: decimal
+		formatString: #,0.00
+		summarizeBy: sum
+		sourceColumn: Price
+
+	column Status
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Status
+
+	column Comment
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Comment
+
+	column LastUpdatedAt
+		dataType: dateTime
+		formatString: General Date
+		summarizeBy: none
+		sourceColumn: LastUpdatedAt
+
+	partition ProductPricing = m
+		mode: directQuery
+		source =
+				let
+				    Source = Sql.Database("oceuug7f3qounnfmfnhycc226y-65tud4sbpyqerlsox3n7ff45la.database.fabric.microsoft.com", "WritebackDemoDB-71c83565-4e2a-4a3f-815e-d23a71e8c244"),
+				    Data = Source{[Schema="dbo",Item="ProductPricing"]}[Data]
+				in
+				    Data
+

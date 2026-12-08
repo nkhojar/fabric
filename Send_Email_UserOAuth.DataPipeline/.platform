@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "DataPipeline",
+    "displayName": "Send_Email_UserOAuth",
+    "description": "DRAFT - Outlook user OAuth email from/to nikhojar@microsoft.com. Corporate mailbox sign-in and consent pending. Inactive until an approved connection is bound. Existing SPN/WI pipelines unchanged."
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "7a5ebdb2-78da-8d66-4ab7-622d5de1a1f9"
+  }
+}

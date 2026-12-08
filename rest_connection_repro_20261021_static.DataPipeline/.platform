@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "DataPipeline",
+    "displayName": "rest_connection_repro_20261021_static",
+    "description": "static connection reference; isolated REST parameterization reproduction."
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "1c1310c1-bf3b-a37d-4014-3c5eb898e495"
+  }
+}
