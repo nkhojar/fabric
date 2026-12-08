@@ -21,7 +21,7 @@
 from decimal import Decimal
 
 RELEASE = "1.0.0"
-STRICT_VALIDATION = False
+STRICT_VALIDATION = True
 
 
 def summarize_sales(rows, strict=False):
