@@ -20,6 +20,11 @@ class SalesTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Duplicate"):
             summarize_sales(rows + [rows[0]], strict=True)
 
+    def test_notebook_configuration_rejects_bad_orders(self):
+        rows = SALES["demo_rows"]()
+        with self.assertRaisesRegex(ValueError, "Duplicate"):
+            summarize_sales(rows + [rows[0]], strict=SALES["STRICT_VALIDATION"])
+
     def test_invalid_quantity_is_rejected(self):
         for quantity in (0, -1, True, 1.5):
             with self.subTest(quantity=quantity), self.assertRaisesRegex(ValueError, "quantity"):
