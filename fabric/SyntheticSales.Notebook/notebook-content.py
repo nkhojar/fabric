@@ -11,7 +11,7 @@
 
 # MARKDOWN ********************
 
-# # Synthetic sales - isolated Fabric ALM demo
+# # Synthetic sales - Developer B release preview
 # All rows are generated in this notebook. No customer data, credentials,
 # external connections, lakehouse dependencies, or persistent writes.
 # This baseline is suitable for feature branches and staged promotion.
@@ -66,6 +66,7 @@ expected = {"North": "225.00", "South": "150.00"}
 if result != expected:
     raise AssertionError(f"Sales validation failed: {result!r} != {expected!r}")
 print({"release": RELEASE, "validation": "PASS", "totals": result, "grand_total": "375.00"})
+print("Developer B preview: release banner only; sales logic is unchanged.")
 
 # METADATA ********************
 
